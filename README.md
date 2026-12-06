@@ -22,3 +22,8 @@ Objetivo: aprender a publicar meu portfólio no GitHub.
 
 - Criei minha primeira branch.
 - Aprendi a alternar entre branches usando git switch.
+
+## Meu primeiro Pull Request
+
+- Estou aprendendo a trabalhar com Pull Requests.
+- Aprendi a publicar branches no GitHub.
