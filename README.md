@@ -17,3 +17,8 @@ Objetivo: aprender a publicar meu portfólio no GitHub.
 - Primeira conexão SSH configurada
 - Primeiro commit realizado.
 - Primeiro projeto publicado no GitHub.
+
+## Aprendendo sobre branches
+
+- Criei minha primeira branch.
+- Aprendi a alternar entre branches usando git switch.
